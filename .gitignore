@@ -1,0 +1,13 @@
+# Terraform state
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Keys
+*.pem
+*.pem.pub
+
+# Editor files
+*~
+*.swp
+*.tfvim
